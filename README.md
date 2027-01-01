@@ -64,3 +64,8 @@ See the [HY-MT2 document](docs/HYMT2-LOCAL.md) for Apple Silicon toolchain and r
 Application source is [MIT licensed](LICENSE), with the original attribution retained in [NOTICE](NOTICE). Thanks to AudioScript, Tauri, sherpa-onnx, MLX, CTranslate2 and the model maintainers.
 
 Models and dependencies keep their own licenses. In particular, the OPUS Chinese-to-English model requires CC-BY-4.0 attribution, and the optional NLLB model carries CC-BY-NC-4.0 restrictions. Review the [third-party notices](src-tauri/resources/third-party/THIRD_PARTY_NOTICES.md) and relevant model cards before redistribution or use.
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
